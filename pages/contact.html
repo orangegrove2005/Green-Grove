@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Green Grove</title>
+  <meta name="description" content="Get in touch with Green Grove. Find our address, opening hours, and contact form.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Skip to main content link for accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Main Navigation -->
+  <nav id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo" aria-label="Green Grove home">
+        <div class="nav__logo-icon" aria-hidden="true">🌿</div>
+        Green <em>Grove</em>
+      </a>
+      <button class="nav__hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="activities.html">Activities</a></li>
+        <li><a href="news.html">News & Events</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn btn--primary nav-donate-btn">Donate</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- Page Hero Section -->
+    <section class="page-hero section" aria-label="Page header">
+      <div class="container">
+        <!-- Breadcrumb Navigation -->
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">›</span>
+          <span aria-current="page">Contact</span>
+        </nav>
+        <div class="page-hero__content">
+          <span class="label">Get In Touch</span>
+          <h1>We'd love to hear from you</h1>
+          <p>Whether you want to volunteer, donate, schedule a session, or learn more, our friendly team is here to help.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form and Information Section -->
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="two-col contact-grid">
+
+          <!-- Contact Form Column -->
+          <div class="reveal">
+            <h2 id="contact-heading" class="mb-lg">Send us a message</h2>
+
+            <!-- Contact Form -->
+            <form id="contact-form" novalidate aria-label="Contact form">
+
+              <!-- Name Field -->
+              <div class="form-group" id="name-group">
+                <label for="name">Full name <span aria-hidden="true">*</span></label>
+                <input type="text"
+                        id="name"
+                        name="name"
+                        autocomplete="name"
+                        required
+                        aria-required="true"
+                        aria-describedby="name-error">
+                <span class="error-msg" id="name-error" role="alert"></span>
+              </div>
+
+              <!-- Email Field -->
+              <div class="form-group" id="email-group">
+                <label for="email">Email address <span aria-hidden="true">*</span></label>
+                <input type="email"
+                        id="email"
+                        name="email"
+                        autocomplete="email"
+                        required
+                        aria-required="true"
+                        aria-describedby="email-error">
+                <span class="error-msg" id="email-error" role="alert"></span>
+              </div>
+
+              <!-- Topic Select Field -->
+              <div class="form-group">
+                <label for="topic">What's this about?</label>
+                <select id="topic" name="topic" aria-label="Select enquiry topic">
+                  <option value="">— Please select —</option>
+                  <option value="volunteer">Volunteering</option>
+                  <option value="donate">Donations &amp; Fundraising</option>
+                  <option value="sessions">Booking a session</option>
+                  <option value="schools">School / youth programmes</option>
+                  <option value="corporate">Corporate partnerships</option>
+                  <option value="media">Media &amp; press</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+
+              <!-- Message Textarea -->
+              <div class="form-group" id="message-group">
+                <label for="message">Your message <span aria-hidden="true">*</span></label>
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          required
+                          aria-required="true"
+                          aria-describedby="message-error"></textarea>
+                <span class="error-msg" id="message-error" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary">Send Message</button>
+              <p class="form-note">
+                Fields marked <span aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.
+                We aim to respond within 2 working days.
+              </p>
+            </form>
+
+            <!-- Success Message (Hidden by default) -->
+            <div class="form-success" id="form-success" role="status" aria-live="polite">
+              <p class="success-icon" aria-hidden="true">✅</p>
+              <h3>Message sent!</h3>
+              <p>Thank you for getting in touch. We'll be back to you within 2 working days.</p>
+            </div>
+          </div>
+
+          <!-- Contact Information Column -->
+          <div class="reveal">
+            <h2 class="mb-lg">Find us</h2>
+
+            <div class="flex-col">
+
+              <!-- Address Info Card -->
+              <div class="info-card">
+                <div class="info-card__icon" aria-hidden="true">📍</div>
+                <div>
+                  <h4>Address</h4>
+                  <address>
+                    Green Grove<br>
+                    20 Cong Hoa<br>
+                    Ho Chi Minh city<br>
+                  </address>
+                </div>
+              </div>
+
+              <!-- Phone Info Card -->
+              <div class="info-card">
+                <div class="info-card__icon" aria-hidden="true">📞</div>
+                <div>
+                  <h4>Phone</h4>
+                  <p><a href="tel:0123456789">0123456789</a></p>
+                </div>
+              </div>
+
+              <!-- Email Info Card -->
+              <div class="info-card">
+                <div class="info-card__icon" aria-hidden="true">✉️</div>
+                <div>
+                  <h4>Email</h4>
+                  <p><a href="mailto:xinchao@greengrove.org">xinchao@greengrove.org</a></p>
+                </div>
+              </div>
+
+              <!-- Opening Hours Info Card -->
+              <div class="info-card">
+                <div class="info-card__icon" aria-hidden="true">🕐</div>
+                <div class="info-card__hours">
+                  <h4>Opening Hours</h4>
+                  <table class="hours-table" aria-label="Office opening hours">
+                    <tbody>
+                      <tr><td>Monday</td><td>9:00am – 5:00pm</td></tr>
+                      <tr><td>Tuesday</td><td>9:00am – 5:00pm</td></tr>
+                      <tr><td>Wednesday</td><td>9:00am – 5:00pm</td></tr>
+                      <tr><td>Thursday</td><td>9:00am – 5:00pm</td></tr>
+                      <tr><td>Friday</td><td>Closed</td></tr>
+                      <tr><td>Weekend</td><td>Closed (garden sessions vary)</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section section--alt" aria-labelledby="map-heading">
+      <div class="container">
+        <h2 id="map-heading" class="sr-only">Our location on a map</h2>
+        <div class="embed-container reveal">
+          <iframe
+            title="Greenwich Việt Nam - 20 Cộng Hòa"
+            width="100%"
+            height="360"
+            frameborder="0"
+            scrolling="no"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=106.6424,10.7934,106.6624,10.8134&layer=mapnik&marker=10.8034,106.6525"
+          ></iframe>
+          <p>
+        <a href="https://www.openstreetmap.org/?mlat=10.8034&mlon=106.6525#map=15/10.8034/106.6525" target="_blank">
+    
+        </a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer id="main-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Brand Column -->
+        <div class="footer__brand">
+          <div class="footer__logo"><div class="footer__logo-icon" aria-hidden="true">🌿</div>Green <em>Grove</em></div>
+          <p>A community-led environmental charity. Registered Charity GREENWICH00000.</p>
+          <div class="footer__socials">
+            <a href="https://facebook.com" aria-label="Green Grove on Facebook">📘</a>
+            <a href="https://instagram.com" aria-label="Green Grove on Instagram">📷</a>
+            <a href="https://twitter.com" aria-label="Green Grove on Twitter">𝕏</a>
+          </div>
+        </div>
+        
+        <!-- Activities Links Column -->
+        <nav class="footer__col" aria-label="Footer activities"><h4>Activities</h4><ul><li><a href="activities.html#gardening">Community Gardening</a></li><li><a href="activities.html#woodland">Community Woodlands</a></li><li><a href="activities.html#food">Food, Cooking & Health</a></li><li><a href="activities.html#youth">Children & Young People</a></li></ul></nav>
+        
+        <!-- Organisation Links Column -->
+        <nav class="footer__col" aria-label="Footer site links"><h4>Organisation</h4><ul><li><a href="about.html">About Us</a></li><li><a href="news.html">News & Events</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+        
+        <!-- Contact Information Column -->
+        <div class="footer__col"><h4>Contact Us</h4><address>Green Grove, 20 Cong Hoa<br>Ho Chi Minh city<br><a href="tel:0123456789">0123456789</a><br><a href="mailto:xinchao@greengrove.org">xinchao@greengrove.org</a></address></div>
+      </div>
+      
+      <!-- Footer Bottom -->
+      <div class="footer__bottom">
+        <span>© <span id="current-year">2026</span> Green Grove. All rights reserved.</span>
+        <span>Privacy Policy · Accessibility Statement</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="../js/main.js"></script>
+</body>
+</html>
